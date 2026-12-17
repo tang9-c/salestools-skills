@@ -1,5 +1,5 @@
 {
-  "source_commit": "21a8e959f6a962e35076cc13f05e833ef874613d",
+  "source_commit": "2ac2d04f253fc188eb893c0f4c157d0a7814dc47",
   "skills": [
     "salestools-customer-assessment",
     "salestools-contact-management",
@@ -8,23 +8,23 @@
   ],
   "sha256": {
     "README.md": "9a2d73a04becf2cb924a9217ef32922fa06e9a6b48f34beb4afae2931a7b5f2e",
-    "skills/sales-deal-next-steps/SKILL.md": "480977d34412994429480b5a951547a94c5538fd84b7747127a6c8682a9a1137",
+    "skills/sales-deal-next-steps/SKILL.md": "28e549b3a8cfd29035412470f56415093b36e77a4db88e5e35ede8358ec5c9e4",
     "skills/sales-deal-next-steps/references/analysis.md": "0995d8cfa1f0657b9f23e312592c3888e267e69f484e313867db77904015bb81",
-    "skills/sales-deal-next-steps/references/display.md": "cab5694754fb9daf72417c3a1dd754a91e0a51e694d46d6b8928b7741de79ac3",
+    "skills/sales-deal-next-steps/references/display.md": "8c3d2faf28b1eb4bfc98086d3e5ffab62b0528e7411c5cfc5f4adc1b513c9e67",
     "skills/sales-deal-next-steps/references/emails.md": "f62319f0daa38188e23159009228247d4838b99f929e142332c645f1ced75614",
-    "skills/sales-deal-next-steps/references/examples.md": "e2976aec9444a4aea8816a7c83dee7c41aae827f395467732ee74ad553302af5",
-    "skills/sales-deal-next-steps/references/products.md": "23bd5225ba40eeba89cbc3ab14df2efd708b666e19c3ca4681225b9a032e0a4d",
+    "skills/sales-deal-next-steps/references/examples.md": "9e67577b9e59b9693fe07714912af674790035de98efe60d769e6894eb191430",
+    "skills/sales-deal-next-steps/references/products.md": "accee34a6b2261042b6c796a92d4fdbeb8516402309ea725e12fd1a925cf8b3a",
     "skills/sales-deal-next-steps/references/roles.md": "6ce0f644d44d1f54d2ef2eefb5d171e7eabdfd01f21ec8da48e7c75bd639c4ae",
     "skills/sales-deal-next-steps/scripts/validate_mcp_call.py": "81a29632c892fde22b8c39af28499667fc6659c08c9c095152a7a7b072e488cb",
-    "skills/sales-deal-review/SKILL.md": "6d29982444205201627fd93ebf907525812ac11a72a42a60451f1a6aa20283c5",
-    "skills/sales-deal-review/references/evidence-and-review.md": "4daec7df2249b8e3d9d20ba748face7d4b51031a75d0aabf5a359896415d0cb2",
-    "skills/sales-deal-review/references/examples.md": "aaf2fab90e0fe37ad383d9d26756e4fcb2afe1ac3d13ba069e17b3bed3b4bee1",
+    "skills/sales-deal-review/SKILL.md": "154101b71bbf9c825cf38c94565a1525449e12d5976f69a14fd6a01e8346d9ff",
+    "skills/sales-deal-review/references/evidence-and-review.md": "7733c7847012d86e11097a1899802a775a7810ae766d74c7eea8cdfb724e8187",
+    "skills/sales-deal-review/references/examples.md": "7d05d94bc7a47623f43588f1c2a890483935f190849079c457e3ae9d344f94a1",
     "skills/sales-deal-review/references/execution.md": "bbd5cf466b69cd0ac1a332829ab6e8c00fa0c51bbcf2f5ea1df5e5539d88a26e",
     "skills/sales-deal-review/references/file-evidence.md": "38c50be4152e8317e2855100b562810fcd0506d6df54794133348d673b3e9e6f",
-    "skills/sales-deal-review/references/frameworks.md": "ab272a41066ad84f02441c2b0361bf7d5cf86c5771f4c1d6cde58803e300ba6b",
-    "skills/sales-deal-review/references/quality-check.md": "f2a84364c99cc9f5965a1c83c56e9be1d0c0d7053d9e1de948f2bc87ead5266c",
+    "skills/sales-deal-review/references/frameworks.md": "bfb319785379ec1061d7bd21e9f202ba14e8b69f02fcf9aae4c7b6e7e2469e16",
+    "skills/sales-deal-review/references/quality-check.md": "9e581e169c05f14e6584ec0706e37723c50d468b30d6d03a1a56bc989c1f6a67",
     "skills/sales-deal-review/references/writeback.md": "705c4921611cac7553da7cdbb9cacffbc393877559933f91cb415d4d4606c9f2",
-    "skills/sales-deal-review/scripts/check_report.py": "6313910f7efb542cedaff42bd6b6284d04bdcaa56c85801e9bb98e76dcaf79bd",
+    "skills/sales-deal-review/scripts/check_report.py": "a683d67ea00bbdd75ef2d37d69dd86904ebd148be156b4e5aaba77d187c5ecf0",
     "skills/sales-deal-review/scripts/validate_mcp_call.py": "6930338df02aa27116b4cbd2e7bb46cd75e626b49931c92196d7cb71bc24502d",
     "skills/salestools-contact-management/SKILL.md": "2460906a4221e4806423e275cc0fcc12a7ad5559bfea617ab3f4a25d725b6973",
     "skills/salestools-contact-management/references/company-context.md": "18312e2b1ab9001027dca2e25d215e370d67f1a6a0fa9dcd3e049d1116e67806",
@@ -52,5 +52,17 @@
     "skills/salestools-customer-assessment/references/sales-briefs.md": "95e37df38368e915ddadb04088d1f266bd776b8b1607d12d83f1dd823b78c545",
     "skills/salestools-customer-assessment/references/tasks-and-ids.md": "c76d0978d1aa47f98ca8b93e6fb646dc7440a218244a1d0c420a48fc221b2bfe",
     "skills/salestools-customer-assessment/scripts/validate_mcp_call.py": "3edda0a44847aca7c515124ab78accb3a9f6bc3e506c3f620fffa022814ce764"
-  }
+  },
+  "preserved_from": {
+    "source_commit": "21a8e959f6a962e35076cc13f05e833ef874613d",
+    "paths": [
+      "skills/sales-deal-review/references/writeback.md",
+      "skills/sales-deal-review/scripts/validate_mcp_call.py",
+      "skills/salestools-contact-management/references/company-context.md"
+    ]
+  },
+  "sanitized_paths": [
+    "skills/sales-deal-review/SKILL.md",
+    "skills/sales-deal-next-steps/references/products.md"
+  ]
 }

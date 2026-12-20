@@ -1,5 +1,5 @@
 {
-  "source_commit": "2ac2d04f253fc188eb893c0f4c157d0a7814dc47",
+  "source_commit": "83b81a1d51a5ce7ccc86f352539bd31826c88e40",
   "skills": [
     "salestools-customer-assessment",
     "salestools-contact-management",
@@ -16,13 +16,13 @@
     "skills/sales-deal-next-steps/references/products.md": "accee34a6b2261042b6c796a92d4fdbeb8516402309ea725e12fd1a925cf8b3a",
     "skills/sales-deal-next-steps/references/roles.md": "6ce0f644d44d1f54d2ef2eefb5d171e7eabdfd01f21ec8da48e7c75bd639c4ae",
     "skills/sales-deal-next-steps/scripts/validate_mcp_call.py": "81a29632c892fde22b8c39af28499667fc6659c08c9c095152a7a7b072e488cb",
-    "skills/sales-deal-review/SKILL.md": "154101b71bbf9c825cf38c94565a1525449e12d5976f69a14fd6a01e8346d9ff",
-    "skills/sales-deal-review/references/evidence-and-review.md": "7733c7847012d86e11097a1899802a775a7810ae766d74c7eea8cdfb724e8187",
+    "skills/sales-deal-review/SKILL.md": "43293337cb7fccab26e8b6ecb1ca2a3f92e444f81223162deb9f466b317c500e",
+    "skills/sales-deal-review/references/evidence-and-review.md": "4237d0369ef66bc3e1ba9dc79ae7f3a4f7f51a7ca49b810b6f40c936d6332887",
     "skills/sales-deal-review/references/examples.md": "7d05d94bc7a47623f43588f1c2a890483935f190849079c457e3ae9d344f94a1",
     "skills/sales-deal-review/references/execution.md": "bbd5cf466b69cd0ac1a332829ab6e8c00fa0c51bbcf2f5ea1df5e5539d88a26e",
     "skills/sales-deal-review/references/file-evidence.md": "38c50be4152e8317e2855100b562810fcd0506d6df54794133348d673b3e9e6f",
     "skills/sales-deal-review/references/frameworks.md": "bfb319785379ec1061d7bd21e9f202ba14e8b69f02fcf9aae4c7b6e7e2469e16",
-    "skills/sales-deal-review/references/quality-check.md": "9e581e169c05f14e6584ec0706e37723c50d468b30d6d03a1a56bc989c1f6a67",
+    "skills/sales-deal-review/references/quality-check.md": "d1a572c52115dbab5976bf4389b7f5348e0956b0453ae7e7265dabd49f715225",
     "skills/sales-deal-review/references/writeback.md": "705c4921611cac7553da7cdbb9cacffbc393877559933f91cb415d4d4606c9f2",
     "skills/sales-deal-review/scripts/check_report.py": "a683d67ea00bbdd75ef2d37d69dd86904ebd148be156b4e5aaba77d187c5ecf0",
     "skills/sales-deal-review/scripts/validate_mcp_call.py": "6930338df02aa27116b4cbd2e7bb46cd75e626b49931c92196d7cb71bc24502d",

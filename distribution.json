@@ -1,5 +1,5 @@
 {
-  "source_commit": "343d09b308d7fdd89f9b32759dab64feb335e073",
+  "source_commit": "fdefccf2c27e5bff93b2fb3527747a15dbde517a",
   "skills": [
     "salestools-customer-assessment",
     "salestools-contact-management",
@@ -16,17 +16,17 @@
     "skills/sales-deal-next-steps/references/products.md": "accee34a6b2261042b6c796a92d4fdbeb8516402309ea725e12fd1a925cf8b3a",
     "skills/sales-deal-next-steps/references/roles.md": "6ce0f644d44d1f54d2ef2eefb5d171e7eabdfd01f21ec8da48e7c75bd639c4ae",
     "skills/sales-deal-next-steps/scripts/validate_mcp_call.py": "81a29632c892fde22b8c39af28499667fc6659c08c9c095152a7a7b072e488cb",
-    "skills/sales-deal-review/SKILL.md": "3cd6cb91a664177f6df304c3010e58a4a0af121f241e95bbb40c82bf97019993",
-    "skills/sales-deal-review/references/evidence-and-review.md": "1d234f1d067efdebce0ed0f75333bef96ffb101f47b57690a54729284708737e",
+    "skills/sales-deal-review/SKILL.md": "51c7572d44a3f59f53ea3aa93c7f98128d93be7ba5e2f8881572451c5f997dc5",
+    "skills/sales-deal-review/references/evidence-and-review.md": "7eb6e303fe6ac2c557256b2d996393e52fc1a4cd475806ef812b1794ad40a392",
     "skills/sales-deal-review/references/examples.md": "7d05d94bc7a47623f43588f1c2a890483935f190849079c457e3ae9d344f94a1",
-    "skills/sales-deal-review/references/execution.md": "bbd5cf466b69cd0ac1a332829ab6e8c00fa0c51bbcf2f5ea1df5e5539d88a26e",
+    "skills/sales-deal-review/references/execution.md": "b14702e6b7b82c797c82f21130a37ea8db0a80d87b8880495e90c50c5f35f38b",
     "skills/sales-deal-review/references/file-evidence.md": "38c50be4152e8317e2855100b562810fcd0506d6df54794133348d673b3e9e6f",
     "skills/sales-deal-review/references/frameworks.md": "bfb319785379ec1061d7bd21e9f202ba14e8b69f02fcf9aae4c7b6e7e2469e16",
-    "skills/sales-deal-review/references/quality-check.md": "715c82a4e41ddf027d3281387cbb61f9c6a51f2ada1a9f5e48272733f1b293fd",
+    "skills/sales-deal-review/references/quality-check.md": "fa0d732d52f597f65de515edbf4cdc33e97bc29fd424382ddf779180fd75acb7",
     "skills/sales-deal-review/references/writeback.md": "705c4921611cac7553da7cdbb9cacffbc393877559933f91cb415d4d4606c9f2",
     "skills/sales-deal-review/scripts/check_report.py": "a683d67ea00bbdd75ef2d37d69dd86904ebd148be156b4e5aaba77d187c5ecf0",
     "skills/sales-deal-review/scripts/review_window.py": "8c109d0a97d2441335615dbf0320c747afa48dc374f7afb82bb2cbfe37ee1967",
-    "skills/sales-deal-review/scripts/validate_mcp_call.py": "6930338df02aa27116b4cbd2e7bb46cd75e626b49931c92196d7cb71bc24502d",
+    "skills/sales-deal-review/scripts/validate_mcp_call.py": "5792b694ea622cb9230d2741df8dfb6f9d2fc4c99c31da8d7d4cd992e5283657",
     "skills/salestools-contact-management/SKILL.md": "2460906a4221e4806423e275cc0fcc12a7ad5559bfea617ab3f4a25d725b6973",
     "skills/salestools-contact-management/references/company-context.md": "18312e2b1ab9001027dca2e25d215e370d67f1a6a0fa9dcd3e049d1116e67806",
     "skills/salestools-contact-management/references/contact-limits.md": "25b4efc27333346466a8ac2ecddd185327acf34b1f7bdcbfabae23915f1d53a0",
@@ -58,9 +58,11 @@
     "source_commit": "21a8e959f6a962e35076cc13f05e833ef874613d",
     "paths": [
       "skills/sales-deal-review/references/writeback.md",
-      "skills/sales-deal-review/scripts/validate_mcp_call.py",
       "skills/salestools-contact-management/references/company-context.md"
-    ]
+    ],
+    "partial_paths": {
+      "skills/sales-deal-review/scripts/validate_mcp_call.py": "WRITEBACK_FIELDS and visibleFields checks"
+    }
   },
   "sanitized_paths": [
     "skills/sales-deal-review/SKILL.md",

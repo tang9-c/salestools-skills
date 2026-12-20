@@ -107,17 +107,51 @@ def result(name, args, data):
     return 'needs_confirmation'
 
 
+def auth_error(response):
+    items = response.get('content')
+    if response.get('isError') is True and isinstance(items, list) and len(items) == 1:
+        item = items[0]
+        if item.get('type') == 'text':
+            return item.get('text')
+    return None
+
+
 def history(packet):
+    # Never silently skip a revoked read and rediscover an earlier valid preview.
+    active = []
+    subjects = {}
     for entry in packet.get('history', []):
         try:
             call = entry['call']
             name, args = call['name'], call['arguments']
-            data = payload(entry['response'])
-            if name in TOOLS:
-                result(name, args, data)
-                yield name, args, data
+            response = entry['response']
+            code = auth_error(response)
+            if code == 'ZOHO_PERSONAL_AUTH_REQUIRED' or (
+                code == 'ZOHO_PERMISSION_DENIED' and name in ('get_deal_review_context', 'get_deal_review_evidence')
+            ):
+                active.clear()
+                subjects.clear()
+                continue
+            if name not in TOOLS:
+                continue
+            data = payload(response)
+            decision = result(name, args, data)
+            if decision == 'disconnected' or (name == 'connect_zoho' and decision == 'needs_authorization'):
+                active.clear()
+                subjects.clear()
+            if name == 'get_deal_review_context':
+                deal = data['deal']
+                subject = (deal['ref'], deal.get('accountId'))
+                key = args['dealId']
+                if key in subjects and subjects[key] != subject:
+                    active.clear()
+                    subjects.clear()
+                    continue
+                subjects[key] = subject
+            active.append((name, args, data))
         except (Invalid, KeyError, TypeError, AttributeError, ValueError):
             continue
+    return active
 
 
 def request(packet):
@@ -148,7 +182,7 @@ def request(packet):
     if name == 'disconnect_zoho':
         require(constraints.get('allow_disconnect') is True, 'DISCONNECT_NOT_REQUESTED')
 
-    past = list(history(packet))
+    past = history(packet)
     contexts = [data for kind, _, data in past if kind == 'get_deal_review_context']
     search_query = next((args['query'] for kind, args, _ in reversed(past) if kind == 'search_deals'), None)
     searches = [data for kind, search, data in past if kind == 'search_deals' and search['query'] == search_query]
@@ -158,6 +192,8 @@ def request(packet):
     pages = recorded + [data for kind, previous, data in past
                         if kind == 'get_deal_review_evidence' and previous.get('reviewId') == review_id]
     if name == 'get_deal_review_context':
+        window = args.get('window') or {}
+        require(window.get('fromDate') and window.get('throughDate'), 'REVIEW_WINDOW_REQUIRED')
         known = {item['ref']['dealId'] for data in searches for item in data['items']}
         verified = any(data['deal']['ref']['dealId'] == deal_id for data in contexts)
         explicit = bool(deal_id) and confirmations.get('explicitDealId') == deal_id
@@ -234,12 +270,9 @@ def validate(mode, packet):
             decision = 'dispatch_allowed'
             if mode=='result':
                 response = packet['response']
-                items = response.get('content')
-                if response.get('isError') is True and isinstance(items, list) and len(items) == 1:
-                    item = items[0]
-                    code = item.get('text') if item.get('type') == 'text' else None
-                    if code in AUTH_ERROR_DECISIONS:
-                        return {'ok':True,'decision':AUTH_ERROR_DECISIONS[code],'errors':[{'code':code,'path':'$/response'}]}
+                code = auth_error(response)
+                if code in AUTH_ERROR_DECISIONS:
+                    return {'ok':True,'decision':AUTH_ERROR_DECISIONS[code],'errors':[{'code':code,'path':'$/response'}]}
                 data = payload(response)
                 if 'outputSchema' in tool:
                     shared.schema_check(data,tool['outputSchema'],'$/response')

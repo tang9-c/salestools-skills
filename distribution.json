@@ -1,5 +1,5 @@
 {
-  "source_commit": "fdefccf2c27e5bff93b2fb3527747a15dbde517a",
+  "source_commit": "5eb0ae66bab1d432fd68d9c26299fa21a384805a",
   "skills": [
     "salestools-customer-assessment",
     "salestools-contact-management",
@@ -8,16 +8,16 @@
   ],
   "sha256": {
     "README.md": "9a2d73a04becf2cb924a9217ef32922fa06e9a6b48f34beb4afae2931a7b5f2e",
-    "skills/sales-deal-next-steps/SKILL.md": "28e549b3a8cfd29035412470f56415093b36e77a4db88e5e35ede8358ec5c9e4",
+    "skills/sales-deal-next-steps/SKILL.md": "1bb269e28c738a567498a4dc965fb5cf63735bb7b73195a78721175bef38d18b",
     "skills/sales-deal-next-steps/references/analysis.md": "0995d8cfa1f0657b9f23e312592c3888e267e69f484e313867db77904015bb81",
     "skills/sales-deal-next-steps/references/display.md": "8c3d2faf28b1eb4bfc98086d3e5ffab62b0528e7411c5cfc5f4adc1b513c9e67",
     "skills/sales-deal-next-steps/references/emails.md": "f62319f0daa38188e23159009228247d4838b99f929e142332c645f1ced75614",
     "skills/sales-deal-next-steps/references/examples.md": "9e67577b9e59b9693fe07714912af674790035de98efe60d769e6894eb191430",
-    "skills/sales-deal-next-steps/references/products.md": "accee34a6b2261042b6c796a92d4fdbeb8516402309ea725e12fd1a925cf8b3a",
+    "skills/sales-deal-next-steps/references/products.md": "d74fccb454c67bfd0cda79316e2d4c9e55a39b60afe962b22814404f212b6fc7",
     "skills/sales-deal-next-steps/references/roles.md": "6ce0f644d44d1f54d2ef2eefb5d171e7eabdfd01f21ec8da48e7c75bd639c4ae",
     "skills/sales-deal-next-steps/scripts/validate_mcp_call.py": "81a29632c892fde22b8c39af28499667fc6659c08c9c095152a7a7b072e488cb",
-    "skills/sales-deal-review/SKILL.md": "51c7572d44a3f59f53ea3aa93c7f98128d93be7ba5e2f8881572451c5f997dc5",
-    "skills/sales-deal-review/references/evidence-and-review.md": "7eb6e303fe6ac2c557256b2d996393e52fc1a4cd475806ef812b1794ad40a392",
+    "skills/sales-deal-review/SKILL.md": "e43b657360334c3fdfcca04ad47159bf7321a4991c4852e3c405c30bc17c0d95",
+    "skills/sales-deal-review/references/evidence-and-review.md": "5f9b44449f8c49cef64d0da610a3ea7989ce5ea9862ab5b03b7b8d056ef76af2",
     "skills/sales-deal-review/references/examples.md": "7d05d94bc7a47623f43588f1c2a890483935f190849079c457e3ae9d344f94a1",
     "skills/sales-deal-review/references/execution.md": "b14702e6b7b82c797c82f21130a37ea8db0a80d87b8880495e90c50c5f35f38b",
     "skills/sales-deal-review/references/file-evidence.md": "38c50be4152e8317e2855100b562810fcd0506d6df54794133348d673b3e9e6f",
